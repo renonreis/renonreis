@@ -1,19 +1,13 @@
-### Hi there 👋
+<a href="https://renon.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/renonreis/renonreis/main/assets/topo-escuro.svg"><img src="https://raw.githubusercontent.com/renonreis/renonreis/main/assets/topo-claro.svg" width="100%" align="top" alt="Renon Reis, Senior Software Engineer &amp; Tech Lead. Interfaces, e tudo o que as sustenta."></picture></a>
 
-![Metrics](https://metrics.lecoq.io/renonreis)
+Sou Tech Lead na Raio, em Curitiba. Lidero squads em React e TypeScript e cuido de arquitetura, testes e CI/CD. Comecei em 2016, como estagiário de front-end.
 
+### Projetos abertos
 
-<!--
-**renonreis/renonreis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- [Triquetra](https://github.com/renonreis/triquetra-design-system): design system com componentes React acessíveis e design tokens. [Ver o Storybook](https://triquetra.renon.dev)
+- [English Skills](https://github.com/renonreis/english-skills): app de macOS pra treinar conversação em inglês com um tutor de voz.
+- [renon-archive](https://github.com/renonreis/renon-archive): o código do renon.dev.
 
-Here are some ideas to get you started:
+### Contato
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[renon.dev](https://renon.dev) · [LinkedIn](https://www.linkedin.com/in/renonreis) · [e-mail](mailto:renon@renon.com.br) · currículo em [português](https://cv.renon.dev/renonreis/base-pt) e [inglês](https://cv.renon.dev/renonreis/en)
