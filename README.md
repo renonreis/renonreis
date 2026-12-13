@@ -1,6 +1,8 @@
 <a href="https://renon.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/renonreis/renonreis/main/assets/topo-escuro.svg"><img src="https://raw.githubusercontent.com/renonreis/renonreis/main/assets/topo-claro.svg" width="100%" align="top" alt="Renon Reis, Senior Software Engineer &amp; Tech Lead. Interfaces, e tudo o que as sustenta."></picture></a>
 
-Sou Tech Lead na Raio, em Curitiba. Lidero squads em React e TypeScript e cuido de arquitetura, testes e CI/CD. Comecei em 2016, como estagiário de front-end.
+Sou Tech Lead na Raio, em Curitiba. Lidero squads em React e TypeScript e cuido de arquitetura, testes e CI/CD.
+
+Comecei a programar quando isso tudo aqui ainda era `table`, do submundo do PHP ao *por que tem JavaScript no CSS?*
 
 ### Projetos abertos
 
